@@ -109,3 +109,21 @@ deploy:
   type: git
   repo: https://github.com/PiYuanZhouLv/piyuanzhoulv.github.io
   branch: gh-pages
+
+feed:
+  enable: true
+  type:
+    - atom
+    - rss2
+  path:
+    - atom.xml
+    - rss2.xml
+  limit: 20
+  hub:
+  content:
+  content_limit: 140
+  content_limit_delim:
+  order_by: -date
+  icon: images/PiYuanZhouLv.png
+  autodiscovery: true
+  template:

@@ -1,7 +1,7 @@
 ---
 title: GeekChallenge WP
 date: 2026-01-03 03:00:56
-tags:
+tags: WP
 ---
 
 上传一下GeekChallenge的WP

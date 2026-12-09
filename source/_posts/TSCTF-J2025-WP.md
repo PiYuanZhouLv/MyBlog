@@ -2,6 +2,8 @@
 title: TSCTF-J2025 WP
 date: 2025-10-30 22:52:26
 tags:
+  - WP
+  - TSCTF-J2025
 ---
 
 由于是用Word写的啦，还要转成markdown才能传上来，下面给出PDF版本的WP链接
@@ -11,17 +13,6 @@ tags:
 下面的内容与上面一致，但由于转换时的疏忽，可能会：多反斜杠/少反斜杠/多出莫名其妙的星号/多出莫名其妙的换行，请谅解！
 
 最近会抽空对TSCTF-J2025进行复盘，敬请期待~
-
-> 不知道为什么图片路径可能会炸掉，在最后面写了一个简易的修复代码，不能保证一定有用
-> 
-> 如果图炸了的话请手动拼接URL，为
->
-> <span id="urlNow"></span>image-编号.png
-
-<script>
-  document.getElementById("urlNow").innerText = location.href.split('#')[0]
-  document.getElementById("urlNow").innerText += location.href.split('#')[0].slice(-1)==='/'?'':'/'
-</script>
 
 ## Abstract
 
@@ -1150,14 +1141,3 @@ b = sum([[i&1, (i&2)//2] for i in ajust], []) + sum([[(i&4)//4, (i&8)//8] for i 
 for i in range(0, len(b), 8):
     print(chr(int(''.join(map(str, b[i:i+8])), base=2)), end='', flush=True)
 ```
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>

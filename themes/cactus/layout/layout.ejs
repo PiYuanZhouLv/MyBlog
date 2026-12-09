@@ -231,5 +231,17 @@
     </div>
     <%- partial('_partial/styles') %>
     <%- partial('_partial/scripts') %>
+    <% if (is_post()) { %>
+      <script>
+        // 修复图炸的情况
+          (new Array(...document.getElementsByTagName('img'))).forEach(
+              img=>{
+                  if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
+                      console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
+                      img.src=img.src.split('/').slice(-1)
+                  }
+          })
+      </script>
+    <% } %>
 </body>
 </html>

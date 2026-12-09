@@ -1,7 +1,7 @@
 ---
 title: NewStar2025 WP(PDF)
 date: 2025-11-05 19:25:41
-tags:
+tags: WP
 ---
 
 上传一下NewStar2025的WP

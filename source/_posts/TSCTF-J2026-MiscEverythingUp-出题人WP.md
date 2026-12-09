@@ -2,6 +2,9 @@
 title: '[TSCTF-J2026]MiscEverythingUp - 出题人WP'
 date: 2026-10-14 03:25:03
 tags:
+  - WP
+  - TSCTF-J2026
+  - TSCTF-J
 ---
 
 <!-- # MiscEverythingUp 出题人WriteUp <span style="font-size: 0.6em">by 圆周率</span> -->
@@ -1279,14 +1282,3 @@ def map_url(url):
 最后小结一下，这道题虽然涵盖了所有方向，但每个方向考的基本上都是基础（除了SSRF，大概吧），除掉就是因为mix up导致的一些需要交叉考虑的问题/技能，即使把五大方向的选手凑在一起，也未必能很好合作
 
 本题作为我出题史上的第一个史，肯定是会在新生赛比完后上线[每咕一题](https://piyuanzhoulv.github.io/problems/)的，敬请期待（？）
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>

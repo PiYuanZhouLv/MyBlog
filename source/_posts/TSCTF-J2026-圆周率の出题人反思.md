@@ -2,6 +2,9 @@
 title: '[TSCTF-J2026]圆周率の出题人反思'
 date: 2026-10-14 04:18:54
 tags:
+  - WP
+  - TSCTF-J2026
+  - TSCTF-J
 ---
 
 <style>
@@ -436,14 +439,3 @@ def map_url(url):
 圆周率<br>
 2026年10月14日凌晨 写于雁南园
 </p>
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>

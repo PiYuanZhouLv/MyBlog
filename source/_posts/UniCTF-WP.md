@@ -1,7 +1,7 @@
 ---
 title: UniCTF WP
 date: 2026-02-28 18:52:56
-tags:
+tags: WP
 ---
 
 上传一下UniCTF的WP~

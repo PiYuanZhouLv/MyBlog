@@ -2,20 +2,12 @@
 title: TSCTF-J2025 复盘
 date: 2025-11-04 12:33:21
 tags:
+  - WP
+  - TSCTF-J2025
+  - TSCTF-J
 ---
 
 今天下午不想写作业，就来复盘一下TSCTF-J2025吧~
-
-> 不知道为什么图片路径可能会炸掉，在最后面写了一个简易的修复代码，不能保证一定有用
-> 
-> 如果图炸了的话请手动拼接URL，为
->
-> <span id="urlNow"></span>image-编号.png
-
-<script>
-  document.getElementById("urlNow").innerText = location.href.split('#')[0]
-  document.getElementById("urlNow").innerText += location.href.split('#')[0].slice(-1)==='/'?'':'/'
-</script>
 
 ## Misc
 
@@ -227,14 +219,3 @@ admin/admin登录之后在数据源里面就有用户名
 差不多就写到这吧，马上要上英语课了
 
 后面有机会的话可能还会写写Reverse里面solves>=2的题，以及Pwn的一些题目
-
-<script>
-  // 修复图炸的情况
-    (new Array(...document.getElementsByTagName('img'))).forEach(
-        img=>{
-            if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-                console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-                img.src=img.src.split('/').slice(-1)
-            }
-    })
-</script>

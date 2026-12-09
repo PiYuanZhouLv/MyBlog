@@ -2,6 +2,9 @@
 title: '[TSCTF-J2026]!?MisC?! - 出题人WP'
 date: 2026-10-14 03:24:36
 tags:
+  - WP
+  - TSCTF-J2026
+  - TSCTF-J
 ---
 
 <!-- # !?MisC?! 出题人WriteUp <span style="font-size: 0.6em">by 圆周率</span> -->
@@ -176,15 +179,3 @@ print('Flag:', bytes.fromhex(''.join(map(lambda x: f'{x:x}', flag))).decode())
 ~~AI大人✋😭🤚~~
 
 <img src="QQ_1791390626805.png" height="800">
-
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>

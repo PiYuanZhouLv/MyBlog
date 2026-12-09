@@ -2,6 +2,9 @@
 title: '[TSCTF-J2026]MazeGarden - 出题人WP'
 date: 2026-10-14 04:17:21
 tags:
+  - WP
+  - TSCTF-J2026
+  - TSCTF-J
 ---
 
 <!-- # MazeGarden 出题人WriteUp <span style="font-size: 0.6em">by 圆周率</span> -->
@@ -513,14 +516,3 @@ int main() {
     return 0;
 }
 ```
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>

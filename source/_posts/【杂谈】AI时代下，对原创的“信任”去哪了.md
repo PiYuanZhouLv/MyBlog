@@ -2,6 +2,8 @@
 title: 【杂谈】AI时代下，对原创的“信任”去哪了
 date: 2026-11-24 13:44:21
 tags:
+  - 杂谈
+  - 水
 ---
 
 ## AI时代下，对原创的“信任”去哪了<br><span style="font-size: 0.8em">　　—— 因8个全角空格，整篇手写的材料被判AI生成后有感</span>
@@ -23,14 +25,3 @@ tags:
 【全文共1071字，均为人类编写，经知网AIGC检测，AI检出率为0】
 
 ![alt](%E5%B1%8F%E5%B9%95%E6%88%AA%E5%9B%BE%202026-11-24%20130454.png)
-
-<script>
-  // 修复图炸的情况
-  (new Array(...document.getElementsByTagName('img'))).forEach(
-      img=>{
-          if(img.src.split('/')[3]!='images'&&!img.src.startsWith(location.href.split("#")[0])){
-              console.log(`"${decodeURI(img.src.split('/').slice(-1))}" 貌似炸了`)
-              img.src=img.src.split('/').slice(-1)
-          }
-  })
-</script>
